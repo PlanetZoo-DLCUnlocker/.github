@@ -1,11 +1,7 @@
 
 # Planet Zoo DLC Unlocker
 
-- **💾 Version 5.0.0.5** – *Tool files & folders*  
-  👉 [The Latest Release]()
-  
-* **Platform:** Windows
-* **Format:** `.zip` archive
+A lightweight Windows utility for unlocking Planet Zoo DLCs, installed content, and game modifications on Steam.
 
 ---
 
@@ -13,7 +9,7 @@
 
 **Version:** `5.0.0.5`
 
-- **Download:** [Latest Release](#)
+- **Download:** [Latest Release](https://github.com/PlanetZoo-DLCUnlocker/.github/releases)
 
 Extract the archive and run the application to get started.
 
